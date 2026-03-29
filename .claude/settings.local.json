@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ffmpeg:*)",
+      "WebSearch",
+      "WebFetch(domain:github.com)",
+      "Bash(npm show:*)",
+      "Bash(npm view:*)",
+      "Bash(npx tsc:*)"
+    ]
+  }
+}
